@@ -4,6 +4,8 @@ Junior full-stack developer based in Egypt, open to remote work.
 
 **Stack:** Python, Django, Django REST Framework, React, Vite, MySQL, SQLite
 
+**Portfolio:** <https://tamralz22wrong-creator.github.io/> - the projects below with screenshots and live links.
+
 ## Featured projects
 
 - [Pharmacy Manager](https://github.com/tamralz22wrong-creator/pharmacy-manager) - offline pharmacy POS and inventory system (Django REST + React), runs on one Windows PC
